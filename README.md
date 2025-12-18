@@ -2,7 +2,7 @@
 
 ## Objetivo do Projeto
 
-Este projeto captura o áudio que está sendo reproduzido no sistema operacional Windows e salva em um arquivo WAV.
+Este projeto tem como objetivo capturar o áudio que está sendo reproduzido no sistema operacional Windows e reproduzi-lo em um servidor que pode ser acessado por outros dispositivos.
 
 ## Funcionalidade Atual
 
